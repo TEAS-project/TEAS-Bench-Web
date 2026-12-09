@@ -27,7 +27,7 @@ export const POSTS = [
   {
     slug: 'introducing-teasbench',
     title: 'TEASBench: Benchmarking AI Inference the Way It Is Actually Served',
-    date: '2026-11-04',
+    date: '2026-12-07',
     authors: ['The TEAS Team'],
     summary: 'A short tour of TEASBench, and what 484 benchmark configurations reveal about serving today\'s AI models: sparse models, software versions, cost and energy.',
     Body: IntroducingTeasbench,
